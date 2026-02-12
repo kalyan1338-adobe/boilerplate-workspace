@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: https://author-p133911-e1313536.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-forms-ws/main
+    url: https://author-p96753-e1733420.adobeaemcloud.com/bin/franklin.delivery/kalyan1338-adobe/boilerplate-workspace/main
     type: "markup"
     suffix: ".html"
